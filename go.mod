@@ -4,9 +4,9 @@ go 1.27.4
 
 require (
 	github.com/ProtonMail/go-crypto v1.5.2
-	github.com/crgimenes/devengine v0.0.17
+	github.com/crgimenes/devengine v0.0.18
 	github.com/crgimenes/filo v0.1.5
-	github.com/crgimenes/glaze v0.0.86
+	github.com/crgimenes/glaze v0.0.87
 )
 
 require (
